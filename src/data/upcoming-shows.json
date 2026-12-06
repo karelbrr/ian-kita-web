@@ -45,6 +45,12 @@
       "venue": "Private party",
       "location": "Rakovník",
       "location_cs": "Rakovník"
+    },
+    {
+      "date": "2026-12-19",
+      "venue": "Myslo crue Club",
+      "location": "Otrokovice",
+      "location_cs": "Otrokovice"
     }
   ]
 }
