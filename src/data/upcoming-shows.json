@@ -51,6 +51,12 @@
       "venue": "Myslo crue Club",
       "location": "Otrokovice",
       "location_cs": "Otrokovice"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "Private party",
+      "location": "Myslo crue Club, Otrokovice",
+      "location_cs": "Myslo crue Club, Otrokovice"
     }
   ]
 }
